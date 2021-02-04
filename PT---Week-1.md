@@ -2,7 +2,16 @@
 1. Chat function
 2. Preference function
 3. Change profile function
-4. 
+4. Show matching preferences
+5. Matching algorithm
 
 ## Job Stories
-1. W`dfdd`
+1. `When` I made a new match, `I want to` be able to talk to this person, `so I can` know more about him/her and maybe play videogames with him.
+2. `When` I just signed in the dating app, `I want to` be able to set/change my preferences to show people that play the same console, `so I can` find a potential match.
+3. `When` I bought some new games that I like to play, `I want to` be able to add these games to my profile, `so I can` match up with people who also play these games.
+4. `When` I match with someone, `I want to` see on which preferences he/she and i matched, `so I can` talk about these matching preferences with this new match.
+5. `When` I start searching for a match, `I want to` get matched to someone when we both liked each other, `so I can` only get people who I also like.
+
+## Requirements List
+Requirements list for the job story
+> `When` I just signed in the dating app, `I want to` be able to set/change my preferences to show people that play the same console, `so I can` find a potential match.
