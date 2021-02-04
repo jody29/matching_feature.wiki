@@ -1,11 +1,8 @@
 # Backend
-***
 
 # Frontend
-***
 
 # Project Tech
-***
 * [Job Stories](https://github.com/jody29/matching_feature/wiki/PT---Week-1)
 * [Requirements List](https://github.com/jody29/matching_feature/wiki/PT---Week-1)
 
