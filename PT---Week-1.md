@@ -1,3 +1,6 @@
+## Concept and Target Audience
+I want to create a matching app that will bring gamers together. The gamers should be able to find people that have the same console and play the same games. They will be matched based on their console and game preferences.
+
 ## Function List
 1. Chat function
 2. Preference function
@@ -26,3 +29,8 @@ Requirements list for the job story
 | 6 | Set timezone         |                 |                               |                         |
 | 7 |                      |                 | Set biography                 |                         |
 | 8 |                      |                 |                               | Maximum matches per day |
+
+## Wireframe
+
+
+
