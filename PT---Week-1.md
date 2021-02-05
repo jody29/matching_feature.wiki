@@ -15,3 +15,14 @@
 ## Requirements List
 Requirements list for the job story
 > `When` I just signed in the dating app, `I want to` be able to set/change my preferences to show people that play the same console, `so I can` find a potential match.
+
+|   | Must                 | Should          | Could                         | Won't                   |
+|---|----------------------|-----------------|-------------------------------|-------------------------|
+| 1 | Choose console       |                 |                               |                         |
+| 2 |                      | Set minimum age |                               |                         |
+| 3 |                      | Set maximum age |                               |                         |
+| 4 | Set game preferences |                 |                               |                         |
+| 5 |                      |                 | Insert profile picture/avatar |                         |
+| 6 | Set timezone         |                 |                               |                         |
+| 7 |                      |                 | Set biography                 |                         |
+| 8 |                      |                 |                               | Maximum matches per day |
