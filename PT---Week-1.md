@@ -31,6 +31,6 @@ Requirements list for the job story
 | 8 |                      |                 |                               | Maximum matches per day |
 
 ## Wireframe
-
+![WireFrame_Preference](https://user-images.githubusercontent.com/66092262/107134599-e0099c80-68f3-11eb-9231-0fe7b86f05dc.jpg)
 
 
