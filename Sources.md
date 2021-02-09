@@ -1,3 +1,9 @@
+**Progressive Enhancement Cake image** <br>
+Tse, T. (2017). [Progressive Enhancement]. Geraadpleegd van https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323&width=1024
+
+**Append text to file Terminal** <br>
+_Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
+
 **Git commands in Terminal** <br>
 _Atlassian. (2017, 21 september). Basic Git commands | Bitbucket Data Center and Server 7.10. Geraadpleegd op 5 februari 2021, van https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html_
 
@@ -7,8 +13,15 @@ _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. G
 **Markdown table generator** <br>
 _Mardown Tables generator. (z.d.). Geraadpleegd op 5 februari 2021, van https://www.tablesgenerator.com/markdown_tables_
 
-**Append text to file Terminal** <br>
-_Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
-
 **Previous directory Terminal** <br>
 _Pullman, W. (2019, 22 januari). How to Get to the Previous Directory in a Mac Terminal. Geraadpleegd op 5 februari 2021, van https://smallbusiness.chron.com/previous-directory-mac-terminal-49989.html_
+
+**Progressive Enhancement Article** <br>
+Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 9 februari 2021, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+**Progressive Enhancement Cake image** <br>
+Tse, T. (2017). [Progressive Enhancement]. Geraadpleegd van https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323&width=1024
+
+**Progressive Enhancement Core Principles** <br>
+Champeon, S. (2003). Progressive Enhancement and the Future of Web Design - hesketh.com. Geraadpleegd op 9 februari 2021, van http://hesketh.com/publications/progressive_enhancement_and_the_future_of_web_design.html
+
