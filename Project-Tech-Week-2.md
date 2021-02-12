@@ -1,1 +1,1 @@
-### Git Strategy
+## Git Strategy
