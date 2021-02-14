@@ -7,6 +7,9 @@ Driessen, V. (2010, 5 januari). A successful Git branching model. Geraadpleegd o
 **Git commands in Terminal** <br>
 _Atlassian. (2017, 21 september). Basic Git commands | Bitbucket Data Center and Server 7.10. Geraadpleegd op 5 februari 2021, van https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html_
 
+**Git commits** <br>
+Beams, C. (2021, 27 januari). How to Write a Git Commit Message. Geraadpleegd op 14 februari 2021, van https://chris.beams.io/posts/git-commit/
+
 **Git Development Model Image** <br>
 Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.com/img/main-branches@2x.png
 
