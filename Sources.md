@@ -1,11 +1,17 @@
-**Progressive Enhancement Cake image** <br>
-Tse, T. (2017). [Progressive Enhancement]. Geraadpleegd van https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323&width=1024
-
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
+**Git branching model** <br>
+Driessen, V. (2010, 5 januari). A successful Git branching model. Geraadpleegd op 14 februari 2021, van https://nvie.com/posts/a-successful-git-branching-model/
+
 **Git commands in Terminal** <br>
 _Atlassian. (2017, 21 september). Basic Git commands | Bitbucket Data Center and Server 7.10. Geraadpleegd op 5 februari 2021, van https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html_
+
+**Git Development Model Image** <br>
+Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.com/img/main-branches@2x.png
+
+**Git Feature branching Model** <br>
+Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.com/img/fb@2x.png
 
 **learnyounode explanation** <br>
 _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. Geraadpleegd op 5 februari 2021, van https://joecreager.com/learnyounode-unofficial-companion/_
