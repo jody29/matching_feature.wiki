@@ -1,1 +1,1 @@
-Created by [Jody Lorist](https://github.com/jody29) - _Blok Tech_ - Tech 2
+Created by [Jody Lorist](https://github.com/jody29) - _Blok Tech_ - _Tech 2_
