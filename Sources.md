@@ -1,6 +1,9 @@
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
+**Git basic branching** <br>
+Git - Basic Branching and Merging. (z.d.). Geraadpleegd op 15 februari 2021, van https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+
 **Git branching model** <br>
 Driessen, V. (2010, 5 januari). A successful Git branching model. Geraadpleegd op 14 februari 2021, van https://nvie.com/posts/a-successful-git-branching-model/
 
@@ -15,6 +18,9 @@ Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.co
 
 **Git Feature branching Model** <br>
 Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.com/img/fb@2x.png
+
+**Handlebars Introduction** <br>
+Introduction | Handlebars. (z.d.). Geraadpleegd op 15 februari 2021, van https://handlebarsjs.com/guide/#what-is-handlebars
 
 **learnyounode explanation** <br>
 _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. Geraadpleegd op 5 februari 2021, van https://joecreager.com/learnyounode-unofficial-companion/_
