@@ -1,0 +1,11 @@
+# Codeplan Preference Menu
+![CodePlan_Tekengebied 1](https://user-images.githubusercontent.com/66092262/108136008-76d71580-70b9-11eb-940e-1399d793e9fb.png)
+
+### HTML
+First I will write the HTML code. At the top of the page you will see the navbar with an unordered list which contains list elements. These list elements will have an link element with an image in it. These images will be the icons for the various pages. Next I will have a button element. This button will have an icon in it. This icon will be the icon for the preferences. Then I will use an section with an image in it. This image will be the image from an random user. The section will also contain some text, such as the username and some information about him. Next there will be two buttons. These buttons are the like or dislike buttons. Then there is the form, which contains input elements with various types such as checkbox, text, and submit. Each preference will be in a fieldset. Every fieldset will have an legend. The input with checkbox type will have labels for every choice.
+
+### CSS
+Here I want to make sure that the navbar will be on the bottom. This i will do by using the position value and set it to absolute and then bottom to 0. To make sure it will appear horizontal, I will use the display flex and then use the justify content to make sure it is spreaded evenly. The background and border of the button have to be deleted, so that only the icon is visible. Then I will make sure that the image of the random user will have an border-radius. The text that provides user name and information will be on top of the image. The image will have an gradient so the text will be visible. The like and dislike button will get an border-radius so that these buttons will be round. Finally I have to make sure that the form is not visible. 
+
+### JS
+With JS I will make sure that when the user presses on the preference icon, it will open the preference form. I will do this by toggle between an class when the user clicks/presses on the preference button.
