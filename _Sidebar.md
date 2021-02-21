@@ -6,7 +6,7 @@
 * [Codeplan](https://github.com/jody29/matching_feature/wiki/Frontend:-Codeplan#codeplan-preference-menu)
 
 # Project Tech
-* [Job Stories](https://github.com/jody29/matching_feature/wiki/PT---Week-1#job-stories)
+* [Job Stories](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-1#job-stories)
 * [Requirements List](https://github.com/jody29/matching_feature/wiki/PT---Week-1#requirements-list)
 * [Git Strategy](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-2#git-strategy)
 
