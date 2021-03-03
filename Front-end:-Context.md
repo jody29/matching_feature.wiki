@@ -14,13 +14,13 @@ We can change context by using a ``call()``, ``apply()`` or ``bind()`` method.
 
 **Call()** <br>
 The Call method takes in multiple arguments. But the first argument should always be the context you want to change. After the first one you can pass in any number of comma-seperated values.
-```
+```js
 foo.call(context, param1, param2, param3)
 ```
 
 **Apply()** <br>
 The Apply method only takes in two arguments. The first one is the context you want to change. The second one is the value or array you want to apply to the context.
-```
+```js
 foo.apply(conext,[param1, param2, param3]
 ```
 
