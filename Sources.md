@@ -1,7 +1,7 @@
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
-**Context** <br>
+**Context Research** <br>
 Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Geraadpleegd op 3 maart 2021, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
 
 **CRUD MongoDB** <br>
