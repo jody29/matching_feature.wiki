@@ -5,6 +5,7 @@
 * [Progressive Enhancement](https://github.com/jody29/matching_feature/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 * [Codeplan](https://github.com/jody29/matching_feature/wiki/Frontend:-Codeplan#codeplan-preference-menu)
 * [Scope](https://github.com/jody29/matching_feature/wiki/Front-end:-Scope#scope)
+* [Context](https://github.com/jody29/matching_feature/wiki/Front-end:-Context#context)
 
 # Project Tech
 * [Job Stories](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-1#job-stories)
