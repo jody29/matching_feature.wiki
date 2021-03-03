@@ -1,6 +1,9 @@
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
+**CRUD MongoDB** <br>
+Building a Simple CRUD app with Node, Express, and MongoDB | Zell Liew. (2020, 9 april). Geraadpleegd op 3 maart 2021, van https://zellwk.com/blog/crud-express-mongodb/
+
 **Git basic branching** <br>
 Git - Basic Branching and Merging. (z.d.). Geraadpleegd op 15 februari 2021, van https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
 
@@ -28,6 +31,9 @@ _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. G
 **Markdown table generator** <br>
 _Mardown Tables generator. (z.d.). Geraadpleegd op 5 februari 2021, van https://www.tablesgenerator.com/markdown_tables_
 
+**MongoDB Tutorial** <br>
+Ld, L. (2020, 26 augustus). 🌱 Complete REST API with MongoDB Atlas cloud, Node, and Express in 10 minutes. Geraadpleegd op 3 maart 2021, van https://dev.to/lennythedev/rest-api-with-mongodb-atlas-cloud-node-and-express-in-10-minutes-2ii1
+
 **Previous directory Terminal** <br>
 _Pullman, W. (2019, 22 januari). How to Get to the Previous Directory in a Mac Terminal. Geraadpleegd op 5 februari 2021, van https://smallbusiness.chron.com/previous-directory-mac-terminal-49989.html_
 
@@ -40,3 +46,5 @@ Tse, T. (2017). [Progressive Enhancement]. Geraadpleegd van https://cdn.shopify.
 **Progressive Enhancement Core Principles** <br>
 Champeon, S. (2003). Progressive Enhancement and the Future of Web Design - hesketh.com. Geraadpleegd op 9 februari 2021, van http://hesketh.com/publications/progressive_enhancement_and_the_future_of_web_design.html
 
+**Scoping Research** <br>
+Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd op 3 maart 2021, van https://dmitripavlutin.com/javascript-scope/
