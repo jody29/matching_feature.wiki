@@ -2,7 +2,7 @@
 * [Templating Engine](https://github.com/jody29/matching_feature/wiki/Backend-week-2#templating-engines-research)
 
 # Frontend
-* [Progressive Enhancement](https://github.com/jody29/matching_feature/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Progressive Enhancement](https://github.com/jody29/matching_feature/wiki/Frontend-Week-1:-Progressive-Enhancement-Findings)
 * [Codeplan](https://github.com/jody29/matching_feature/wiki/Frontend:-Codeplan#codeplan-preference-menu)
 * [Scope](https://github.com/jody29/matching_feature/wiki/Front-end:-Scope#scope)
 * [Context](https://github.com/jody29/matching_feature/wiki/Front-end:-Context#context)
