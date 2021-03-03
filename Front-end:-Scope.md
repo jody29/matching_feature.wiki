@@ -29,5 +29,19 @@ function myFunction() {
 };
 
 console.log(name);
-// returns undefined
+// returns Uncaught ReferenceError: currentLang is not defined
 ```
+
+### Block Scope
+A code block in JavaScript defines a scope for variables declared using ``let`` and ``const``. When using ``let`` and ``const`` inside a code block, you won't be able to acces these variables outside the code block. When using ``var`` inside a code block, you will be able to acces this variabel. This is because ``var`` is not local scope protected. 
+```
+if (true) {
+  var name = 'jody'; // name is global scoped because it is a var
+  let hobby = 'football'; // hobby is local scoped because it is a let
+  const age = 21; // age is local scoped because it is a const
+}
+
+console.log(name); // returns jody
+console.log(hobby); // returns Uncaught ReferenceError: currentLang is not defined
+console.log(age); // returns Uncaught ReferenceError: currentLang is not defined
+``` 
