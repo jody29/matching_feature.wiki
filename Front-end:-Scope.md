@@ -8,7 +8,7 @@ Global scope lives as long as your application runs. Local scope lives as long a
 
 ### Global Scope
 Global scope are variables that can be called trough the whole application.
-```
+```js
 // Global variable is defined outside the function
 let name = 'jody';
 
@@ -21,7 +21,7 @@ function myFunction() {
 
 ### Function Scope
 Function scope is when the variable is declared inside a function. This variable can only be used inside this function.
-```
+```js
 function myFunction() {
   let name = 'jody';
   console.log(name)
@@ -34,7 +34,7 @@ console.log(name);
 
 ### Block Scope
 A code block in JavaScript defines a scope for variables declared using ``let`` and ``const``. When using ``let`` and ``const`` inside a code block, you won't be able to acces these variables outside the code block. When using ``var`` inside a code block, you will be able to acces this variabel. This is because ``var`` is not local scope protected. 
-```
+```js
 if (true) {
   var name = 'jody'; // name is global scoped because it is a var
   let hobby = 'football'; // hobby is local scoped because it is a let
