@@ -29,7 +29,7 @@ function myFunction() {
 };
 
 console.log(name);
-// returns Uncaught ReferenceError: currentLang is not defined
+// returns Uncaught ReferenceError: name is not defined
 ```
 
 ### Block Scope
@@ -42,6 +42,6 @@ if (true) {
 }
 
 console.log(name); // returns jody
-console.log(hobby); // returns Uncaught ReferenceError: currentLang is not defined
-console.log(age); // returns Uncaught ReferenceError: currentLang is not defined
+console.log(hobby); // returns Uncaught ReferenceError: hobby is not defined
+console.log(age); // returns Uncaught ReferenceError: age is not defined
 ``` 
