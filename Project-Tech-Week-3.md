@@ -64,6 +64,20 @@ Below you can see my ``.eslintrc.json`` file. In the rules, i decided to not giv
 
 <img width="326" alt="Schermafbeelding 2021-03-09 om 19 52 30" src="https://user-images.githubusercontent.com/66092262/110522366-1adc3b80-8111-11eb-9f57-9bb4fd17c2dc.png">
 
+I have also installed a formatter. I have chosen to install prettier. I think that prettier is much easier to understand and works much better for me than a formatter like Editorconfig.
+
+This is how my ``.prettierrc.json`` file looks like:
+
+```json
+{
+   "trailingComma": "es5",
+   "tabWidth": 4,
+   "semi": false,
+   "singleQuote": true
+{
+```
+
+
 
 
 
