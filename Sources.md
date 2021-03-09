@@ -1,6 +1,9 @@
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
+**Closure Research** <br>
+MDN Web Docs. (2021, 19 februari). Closures - JavaScript | MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
 **Context Research** <br>
 Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Geraadpleegd op 3 maart 2021, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
 
@@ -27,6 +30,9 @@ Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.co
 
 **Handlebars Introduction** <br>
 Introduction | Handlebars. (z.d.). Geraadpleegd op 15 februari 2021, van https://handlebarsjs.com/guide/#what-is-handlebars
+
+**Hoisting research** <br>
+w3schools. (z.d.). JavaScript Hoisting. w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp
 
 **learnyounode explanation** <br>
 _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. Geraadpleegd op 5 februari 2021, van https://joecreager.com/learnyounode-unofficial-companion/_
