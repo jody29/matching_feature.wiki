@@ -14,5 +14,6 @@
 * [Requirements List](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-1#requirements-list)
 * [Git Strategy](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-2#git-strategy)
 * [Development Tools](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-3)
+* [Linters and Formatters](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-3#linters-and-formatters)
 
 [Sources](https://github.com/jody29/matching_feature/wiki/Sources)
