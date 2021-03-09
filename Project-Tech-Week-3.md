@@ -51,6 +51,17 @@ I have decided to install the terminal extension for VS Code. This way i will ha
 
 ![Schermafbeelding 2021-03-07 om 23 52 15](https://user-images.githubusercontent.com/66092262/110257915-4ab80180-7fa0-11eb-957c-f328e28d57ab.png)
 
+***
+
+## Linters and Formatters
+For linting I have decided to install ESLint. This tool is for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs. ESLint is similar to JSLint and JSHint, but there are a few pro's to ESLint:
+
+* ESLint uses Espree for JavaScript parsing.
+* ESLint uses an AST to evaluate patterns in code.
+* ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime.
+
+
+
 
 
 
