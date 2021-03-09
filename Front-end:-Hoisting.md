@@ -20,3 +20,12 @@ console.log(name); // ReferenceError
 
 let name; // Declare let variable after using it
 ```
+When using a ``const`` variable before it is declared, you will get a syntax error. The code will not run.
+```js
+name = 'jody' // Assign jody to name
+
+console.log(name); // Syntax Error
+
+const name;
+```
+To avoid bugs, it's good to always declare all variables at the beginning of every scope.
