@@ -10,6 +10,9 @@ Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Cont
 **CRUD MongoDB** <br>
 Building a Simple CRUD app with Node, Express, and MongoDB | Zell Liew. (2020, 9 april). Geraadpleegd op 3 maart 2021, van https://zellwk.com/blog/crud-express-mongodb/
 
+**ESLint vs JSHint comparison research** <br>
+ESLint vs. JSHint: A Comparison and How to Choose. (2020, 18 april). AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/eslint-vs-jshint/
+
 **Git basic branching** <br>
 Git - Basic Branching and Merging. (z.d.). Geraadpleegd op 15 februari 2021, van https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
 
