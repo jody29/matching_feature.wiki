@@ -60,6 +60,10 @@ For linting I have decided to install ESLint. This tool is for identifying and r
 * ESLint uses an AST to evaluate patterns in code.
 * ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime.
 
+Below you can see my ``.eslintrc.json`` file. In the rules, i decided to not give a error when there are no semicolons used. For the quotes i decided to only use single quotes. <br>
+
+<img width="326" alt="Schermafbeelding 2021-03-09 om 19 52 30" src="https://user-images.githubusercontent.com/66092262/110522366-1adc3b80-8111-11eb-9f57-9bb4fd17c2dc.png">
+
 
 
 
