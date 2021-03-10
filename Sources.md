@@ -1,6 +1,12 @@
 **Append text to file Terminal** <br>
 _Gite, V. (2020, 2 augustus). Linux append text to end of file. Geraadpleegd op 5 februari 2021, van https://www.cyberciti.biz/faq/linux-append-text-to-end-of-file/_
 
+**Badoo Research** <br>
+Wikipedia contributors. (2021a, maart 1). Badoo. Wikipedia. https://en.wikipedia.org/wiki/Badoo
+
+**Bumble Research** <br>
+Wikipedia contributors. (2021c, maart 6). Bumble Inc. Wikipedia. https://en.wikipedia.org/wiki/Bumble_Inc.
+
 **Closure Research** <br>
 MDN Web Docs. (2021, 19 februari). Closures - JavaScript | MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
@@ -46,6 +52,9 @@ _Mardown Tables generator. (z.d.). Geraadpleegd op 5 februari 2021, van https://
 **MongoDB Tutorial** <br>
 Ld, L. (2020, 26 augustus). 🌱 Complete REST API with MongoDB Atlas cloud, Node, and Express in 10 minutes. Geraadpleegd op 3 maart 2021, van https://dev.to/lennythedev/rest-api-with-mongodb-atlas-cloud-node-and-express-in-10-minutes-2ii1
 
+**OkCupid Research** <br>
+Wikipedia contributors. (2021c, maart 6). OkCupid. Wikipedia. https://en.wikipedia.org/wiki/OkCupid
+
 **Previous directory Terminal** <br>
 _Pullman, W. (2019, 22 januari). How to Get to the Previous Directory in a Mac Terminal. Geraadpleegd op 5 februari 2021, van https://smallbusiness.chron.com/previous-directory-mac-terminal-49989.html_
 
@@ -60,3 +69,6 @@ Champeon, S. (2003). Progressive Enhancement and the Future of Web Design - hesk
 
 **Scoping Research** <br>
 Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd op 3 maart 2021, van https://dmitripavlutin.com/javascript-scope/
+
+**Tinder Research** <br>
+Wikipedia contributors. (2021, 4 maart). Tinder (app). Wikipedia. https://en.wikipedia.org/wiki/Tinder_(app)
