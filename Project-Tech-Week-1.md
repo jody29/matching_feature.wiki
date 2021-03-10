@@ -26,7 +26,7 @@ Requirements list for the job story
 | 3 |                      | Set maximum age |                               |                         |
 | 4 | Set game preferences |                 |                               |                         |
 | 5 |                      |                 | Insert profile picture/avatar |                         |
-| 6 | Set timezone         |                 |                               |                         |
+| 6 |                      |   Set Timezone  |                               |                         |
 | 7 |                      |                 | Set biography                 |                         |
 | 8 |                      |                 |                               | Maximum matches per day |
 
