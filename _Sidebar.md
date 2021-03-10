@@ -10,6 +10,7 @@
 * [Closures](https://github.com/jody29/matching_feature/wiki/Front-end:-Closures)
 
 # Project Tech
+* [Research](https://github.com/jody29/matching_feature/wiki/Research-concept)
 * [Job Stories](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-1#job-stories)
 * [Requirements List](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-1#requirements-list)
 * [Git Strategy](https://github.com/jody29/matching_feature/wiki/Project-Tech-Week-2#git-strategy)
