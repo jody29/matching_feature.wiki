@@ -30,7 +30,10 @@ Requirements list for the job story
 | 7 |                      |                 | Set biography                 |                         |
 | 8 |                      |                 |                               | Maximum matches per day |
 
-## Wireframe
+## Wireframe v1
 ![WireFrame_Preference](https://user-images.githubusercontent.com/66092262/107134599-e0099c80-68f3-11eb-9231-0fe7b86f05dc.jpg)
+
+## Wireframe v2
+![wireframe_Tekengebied 1](https://user-images.githubusercontent.com/66092262/110701241-36b70e80-81f1-11eb-8e71-94a13faf81b8.png)
 
 
