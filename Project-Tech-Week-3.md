@@ -37,7 +37,8 @@ If you want to change the background or foreground color to a specific color, th
   }
 ```
 
-I have decided to only use the format on safe setting. I think this works much better for me.
+I have decided to only use the format on safe setting. This means that every time I safe my file, the document will be formatted. This way I don't have to format my file manually. Below you can see my ``settings.json`` file
+
 ![Schermafbeelding 2021-03-07 om 23 32 53](https://user-images.githubusercontent.com/66092262/110257283-78e81200-7f9d-11eb-9179-ec182ff83698.png)
 
 
@@ -52,32 +53,39 @@ I have decided to install the terminal extension for VS Code. This way i will ha
 ![Schermafbeelding 2021-03-07 om 23 52 15](https://user-images.githubusercontent.com/66092262/110257915-4ab80180-7fa0-11eb-957c-f328e28d57ab.png)
 
 ***
+## CLI
+
+<img width="732" alt="Schermafbeelding 2021-03-11 om 15 38 43" src="https://user-images.githubusercontent.com/66092262/110803874-f2bf1a80-827f-11eb-9fae-aaf7d6c87c38.png">
+
+### Prompt
+For my prompt, i've decided to install spaceship-prompt. This is being showcased in the picture above. The advantage of this prompt is that I can always see in which directory I am and on which Github branch I am working on. It also showcases the package version and the Node.js version. Before I used this prompt line, I always had to use the ``git status`` command to see in which branch I am working in. Now I don't have to use that command anymore to see in which branch I am working in.
+
+### Font and color
+I have decided to make the font size of my CLI 2 points bigger. First it was 12pt and now it is 14pt. I think this works much better for me and it is easier to read. I also changed the text color to a bright green color. For me this stands out way more than the white text color. I also think it just looks nice.
+
+
+
+***
 
 ## Linters and Formatters
-For linting I have decided to install ESLint. This tool is for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs. ESLint is similar to JSLint and JSHint, but there are a few pro's to ESLint:
 
-* ESLint uses Espree for JavaScript parsing.
-* ESLint uses an AST to evaluate patterns in code.
-* ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime.
+### Linters
+Before this project, I wasn't really known with any linters. So i decided to do some research in various linters. Linters are used to find any problems in your code. It also helps you to keep your code clean and consistent. It also saves you a lot of time when you forget one little thing that ruins your code.
 
-Below you can see my ``.eslintrc.json`` file. In the rules, i decided to not give a error when there are no semicolons used. For the quotes i decided to only use single quotes. <br>
+I have founded four linters that I wanted to compare: ESLint, JSHint, JSLint, JSCS. Out of these four, ESLint is the most downloaded one. But I wanted to figure out what the pro's and the cons of each linter is. Below you can see a comparison chart of the four linters. For me it was clear that ESLint was the best linter to use, so I decided to install this linter and use it.
 
-<img width="326" alt="Schermafbeelding 2021-03-09 om 19 52 30" src="https://user-images.githubusercontent.com/66092262/110522366-1adc3b80-8111-11eb-9f57-9bb4fd17c2dc.png">
+| ESLint                                                                                                | JSHint                                                                                           | JSLint                                                                                                  | JSCS                                                                                                                             |
+|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+|:heavy_check_mark: Flexible: any rule can be toggled, and  many rules have extra settings that can  be tweaked           | :heavy_check_mark: Most settings can be configured                                                                  |:heavy_check_mark: Comes configured and ready to go                                                                        | :heavy_check_mark: Supports custom reporters, which can make it  easier to integrate with other tools                                               |
+| :heavy_check_mark: Very extensible and has many plugins available                                                        | :heavy_check_mark: Supports a configuration file, making it  easier to use in larger projects                       | :x: JSLint doesn’t have a configuration file,  which can be problematic if you need to change  the settings | :heavy_check_mark: Presets and ready-made configuration files can  make it easy to set up if you follow one of the  available coding styles         |
+| :heavy_check_mark: Easy to understand output                                                                             | :heavy_check_mark: Has support for many libraries out of the box, like jQuery, QUnit, NodeJS, Mocha, etc.           | :x: Limited number of configuration options,  many rules cannot be disabled                                 | :heavy_check_mark: Has a flag to include rule names in reports,  so it’s easy to figure out which rule is causing  which error                      |
+| :heavy_check_mark: Includes many rules not available in other linters,  making ESLint more useful for detecting problems | :heavy_check_mark: Basic ES6 support                                                                                | :x: You can’t add custom rules                                                                              | :heavy_check_mark: Can be extended with custom plugins                                                                                              |
+| :heavy_check_mark: Best ES6 support, and also the only tool to support   JSX                                             | :x: Difficult to know which rule is causing an error                                                 | :x: Undocumented features                                                                                   | :x: Only detects coding style violations. JSCS doesn’t  detect potential bugs such as unused variables, or  accidental globals, etc. |
+| :heavy_check_mark: Supports custom reporters                                                                             | :x: Has two types of option: enforcing and relaxing.  This can make configuration slightly confusing | :x: Difficult to know which rule is causing which error                                                     | :x: Slowest of the four, but this is not a problem in  typical use                                                                   |
+| :x: Some configuration required                                                                           | :x: No custom rule support                                                                           |                                                                                                         |                                                                                                                                  |
+| :x: Slow, but not a hindrance                                                                             |                                                                                                  |                                                                                                         |                                                                                                                                  |
 
-I have also installed a formatter. I have chosen to install prettier. I think that prettier is much easier to understand and works much better for me than a formatter like Editorconfig.
-
-This is how my ``.prettierrc.json`` file looks like:
-
-```json
-{
-   "trailingComma": "es5",
-   "tabWidth": 4,
-   "semi": false,
-   "singleQuote": true
-{
-```
-
-
+### Formatters
 
 
 
