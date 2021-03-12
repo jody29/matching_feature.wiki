@@ -19,6 +19,9 @@ Building a Simple CRUD app with Node, Express, and MongoDB | Zell Liew. (2020, 9
 **ESLint vs JSHint comparison research** <br>
 ESLint vs. JSHint: A Comparison and How to Choose. (2020, 18 april). AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/eslint-vs-jshint/
 
+**Formatter Research** <br>
+Tomaszewski, J. (2018, 24 mei). Keep your code clean forever - Jack Tomaszewski. Medium. https://medium.com/@jtomaszewski/keep-your-code-clean-forever-65c71f7f2df
+
 **Git basic branching** <br>
 Git - Basic Branching and Merging. (z.d.). Geraadpleegd op 15 februari 2021, van https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
 
@@ -43,8 +46,14 @@ Introduction | Handlebars. (z.d.). Geraadpleegd op 15 februari 2021, van https:/
 **Hoisting research** <br>
 w3schools. (z.d.). JavaScript Hoisting. w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp
 
+**JS Refactor Research** <br>
+JS Refactor - Visual Studio Marketplace. (z.d.). Visual Studio Marketplace. Geraadpleegd op 12 maart 2021, van https://marketplace.visualstudio.com/items?itemName=cmstead.jsrefactor
+
 **learnyounode explanation** <br>
 _Creager, J. (2016, 16 juni). Learnyounode Unofficial Companion | Joe Creager. Geraadpleegd op 5 februari 2021, van https://joecreager.com/learnyounode-unofficial-companion/_
+
+**Linter Research** <br>
+Hartikainen, J. (2015, 15 maart). A Comparison of JavaScript Linting Tools - SitePoint. sitepoint. https://www.sitepoint.com/comparison-javascript-linting-tools/#:%7E:text=JSLint%20is%20strict%20and%20not,and%20other%20problems%20as%20well.
 
 **Markdown table generator** <br>
 _Mardown Tables generator. (z.d.). Geraadpleegd op 5 februari 2021, van https://www.tablesgenerator.com/markdown_tables_
@@ -54,6 +63,9 @@ Ld, L. (2020, 26 augustus). 🌱 Complete REST API with MongoDB Atlas cloud, Nod
 
 **OkCupid Research** <br>
 Wikipedia contributors. (2021c, maart 6). OkCupid. Wikipedia. https://en.wikipedia.org/wiki/OkCupid
+
+**Prettier Research** <br>
+StackShare. (z.d.). Why developers like Prettier. Geraadpleegd op 12 maart 2021, van https://stackshare.io/prettier
 
 **Previous directory Terminal** <br>
 _Pullman, W. (2019, 22 januari). How to Get to the Previous Directory in a Mac Terminal. Geraadpleegd op 5 februari 2021, van https://smallbusiness.chron.com/previous-directory-mac-terminal-49989.html_
