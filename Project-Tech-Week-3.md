@@ -72,7 +72,7 @@ I have decided to make the font size of my CLI 2 points bigger. First it was 12p
 ### Linters
 Before this project, I wasn't really known with any linters. So i decided to do some research in various linters. Linters are used to find any problems in your code. It also helps you to keep your code clean and consistent. It also saves you a lot of time when you forget one little thing that ruins your code.
 
-I have founded four linters that I wanted to compare: ESLint, JSHint, JSLint, JSCS. Out of these four, ESLint is the most downloaded one. But I wanted to figure out what the pro's and the cons of each linter is. Below you can see a comparison chart of the four linters. For me it was clear that ESLint was the best linter to use, so I decided to install this linter and use it.
+I have founded four linters that I wanted to compare: ESLint, JSHint, JSLint, JSCS. Out of these four, ESLint is the most downloaded one. But I wanted to figure out what the pro's and the cons of each linter is. Below you can see a comparison chart of the four linters. For me it was clear that ESLint was the best linter to use, mostly because it is easy to understand. So I decided to install this linter and use it.
 
 | ESLint                                                                                                | JSHint                                                                                           | JSLint                                                                                                  | JSCS                                                                                                                             |
 |-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
@@ -86,7 +86,18 @@ I have founded four linters that I wanted to compare: ESLint, JSHint, JSLint, JS
 | :x: Slow, but not a hindrance                                                                             |                                                                                                  |                                                                                                         |                                                                                                                                  |
 
 ### Formatters
+I've decided to do some research into formatters. Formatters are useful because it keeps your code clean and consistent. It's almost the same as a linter, but a formatter does it automatically for you instead of warning you. However, a formatter won't fix any syntax errors. I have come along 3 different formatters which are used the most: Beautify, Prettier and JS Refactor. I decided to take a closer look to these formatters.
 
+| Prettier                                                                                                             | Beautify                                       | JS Refactor                       |
+|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------|-----------------------------------|
+| Atom/VSCode package                                                                                                  | Atom/VSCode package                            | Atom/VSCode package               |
+| Runs offline                                                                                                         | Runs offline                                   | Runs offline                      |
+| Completely free                                                                                                      | Completely free                                | Completely free                   |
+| Customizable                                                                                                         | Customizable                                   | Customizable                      |
+| Open Source                                                                                                          | Open Source                                    | Open Source                       |
+| Supports JavaScript,  TypeScript, Flow, JSX, JSON, CSS, SCSS, Less, HTML, Vue,  Angular, GraphQL, Markdown and  YAML | Supports JavaScript, JSON,  CSS, Sass and HTML | Supports Javascript, Vue and HTML |
+
+Due to the fact that Prettier supports way more languages, I decided to use prettier as my formatter.
 
 
 
