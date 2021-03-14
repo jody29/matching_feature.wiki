@@ -73,6 +73,9 @@ StackShare. (z.d.). Why developers like Prettier. Geraadpleegd op 12 maart 2021,
 **Previous directory Terminal** <br>
 _Pullman, W. (2019, 22 januari). How to Get to the Previous Directory in a Mac Terminal. Geraadpleegd op 5 februari 2021, van https://smallbusiness.chron.com/previous-directory-mac-terminal-49989.html_
 
+**Procfile Research** <br>
+The Procfile | Heroku Dev Center. (z.d.). devcenter. Geraadpleegd op 14 maart 2021, van https://devcenter.heroku.com/articles/procfile
+
 **Progressive Enhancement Article** <br>
 Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 9 februari 2021, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
