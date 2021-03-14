@@ -43,6 +43,9 @@ Driessen, V. (2010a). Development Model [foto]. Geraadpleegd van https://nvie.co
 **Handlebars Introduction** <br>
 Introduction | Handlebars. (z.d.). Geraadpleegd op 15 februari 2021, van https://handlebarsjs.com/guide/#what-is-handlebars
 
+**Heroku vs Vercel Research** <br>
+A. (2020, 2 augustus). How to deploy web apps as a beginner ? DEV Community. https://dev.to/exploreraadi/how-to-deploy-web-apps-as-a-beginner-456o#:%7E:text=Heroku%20%E2%80%93%20It%20is%20a%20platform,to%20Heroku%20after%20logging%20in.&text=Vercel%20%E2%80%93%20Vercel%20is%20also%20a,the%20front%2Dend%20part%20only.
+
 **Hoisting research** <br>
 w3schools. (z.d.). JavaScript Hoisting. w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp
 
